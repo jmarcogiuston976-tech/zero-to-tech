@@ -1,0 +1,30 @@
+{
+  "name": "zero-to-tech",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "hello": "git --version",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "description": "这是 **零到全栈 · 模块 4.1：现代前端第一步——模块化** 的配套代码",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmarcogiuston976-tech/zero-to-tech.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/jmarcogiuston976-tech/zero-to-tech/issues"
+  },
+  "dependencies": {
+    "animejs": "^4.5.0"
+  },
+  "devDependencies": {
+    "vite": "^8.1.3"
+  }
+}
